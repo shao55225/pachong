@@ -1,0 +1,17 @@
+{
+  "name": "smart-mcp-crawler",
+  "version": "1.0.0",
+  "description": "智能MCP爬虫 - 改进版",
+  "main": "enhanced_mcp_execution_script.js",
+  "scripts": {
+    "start": "node enhanced_mcp_execution_script.js",
+    "crawl": "node enhanced_mcp_execution_script.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {},
+  "keywords": ["mcp", "crawler", "playwright"],
+  "author": "Smart MCP Team",
+  "license": "MIT"
+}

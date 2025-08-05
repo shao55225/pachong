@@ -1,0 +1,894 @@
+[
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/",
+    "method": "GET",
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:40.363Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/cdn-cgi/speculation",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "origin": "https://pc-yx-black.ng-demo.xyz",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:41.150Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/js/chunk-vendors.db39b5b4.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:41.151Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/css/chunk-vendors.ab49d789.css",
+    "method": "GET",
+    "headers": {
+      "accept": "text/css,*/*;q=0.1",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:41.151Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/css/app.744ad5aa.css",
+    "method": "GET",
+    "headers": {
+      "accept": "text/css,*/*;q=0.1",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:41.152Z"
+  },
+  {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "origin": "https://pc-yx-black.ng-demo.xyz",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:41.154Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/js/app.3fd65f77.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:41.154Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/img/logo15.ab277722.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/css/app.744ad5aa.css",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.503Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/img/title01.c6084ad9.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.504Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/img/title04.70a0a707.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.504Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/img/logo07.515d52a9.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.507Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/img/icon01-2.49dd8f00.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.508Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/img/icon02-2.e7d9ee38.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.508Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/img/icon03-2.71f6715c.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.508Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/message/getTop50MessageList",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.510Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/index/getSilde?position=1&device=1",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.510Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/index/getWebsiteBasicInfo",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.510Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/restrict/getRestrict",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.510Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/index/getWebsiteBasicInfo",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.510Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserInfo",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.511Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/user/getRegisterItem",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.511Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserBalance",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.511Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/api/apiGameCategory/getApiGameCategoryList",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.511Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/common/sysDictionary/getSysDictionary?dictionaryValue=language_type",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.511Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/common/sysDictionary/getSysDictionary?dictionaryValue=currency_type",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.511Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/img/menu-bg.c7bf4068.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/css/app.744ad5aa.css",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:42.514Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/apiCode/getAllPlatTypes?gameType=2&device=1",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.026Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/apiCode/getAllPlatTypes?gameType=3&device=1",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.026Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/apiCode/getAllPlatTypes?gameType=5&device=1",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.026Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/apiCode/getAllPlatTypes?gameType=1&device=1",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.026Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/apiCode/getAllPlatTypes?gameType=6&device=1",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.026Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/apiCode/getAllPlatTypes?gameType=4&device=1",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.026Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/guest/apiCode/getAllPlatTypes?gameType=7&device=1",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.027Z"
+  },
+  {
+    "url": "https://image-yx.ng-demo.xyz/image/defaultImg/ad01.390468e3.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.120Z"
+  },
+  {
+    "url": "https://image-yx.ng-demo.xyz/image/defaultImg/hzhb.d84562e9.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.121Z"
+  },
+  {
+    "url": "https://image-yx.ng-demo.xyz/image//defaultImg/logo.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.121Z"
+  },
+  {
+    "url": "https://pc-yx-black.ng-demo.xyz/fonts/element-icons.ff18efd1.woff",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "cookie": "AppToken=1610fb91cc0cece406ece847f516499b",
+      "origin": "https://pc-yx-black.ng-demo.xyz",
+      "referer": "https://pc-yx-black.ng-demo.xyz/css/chunk-vendors.ab49d789.css",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.251Z"
+  },
+  {
+    "url": "https://image-yx.ng-demo.xyz/image//defaultImg/photo/photo1.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.278Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/changeLanguageAndCurrency",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "content-type": "application/json",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": "{\"languageType\":\"1\"}",
+    "timestamp": "2025-08-04T22:49:43.278Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/changeLanguageAndCurrency",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "content-type": "application/json",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": "{\"currencyType\":\"CNY\"}",
+    "timestamp": "2025-08-04T22:49:43.279Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/common/sysDictionary/getSysDictionary?dictionaryValue=currency_type",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.279Z"
+  },
+  {
+    "url": "https://image-yx.ng-demo.xyz/image/defaultImg/carousel/23100111580996794229.jpg",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.279Z"
+  },
+  {
+    "url": "https://image-yx.ng-demo.xyz/image/defaultImg/carousel/23100411004257684706.jpg",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.446Z"
+  },
+  {
+    "url": "https://image-yx.ng-demo.xyz/image/defaultImg/carousel/23100411010294714595.jpg",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.446Z"
+  },
+  {
+    "url": "https://image-yx.ng-demo.xyz/image/defaultImg/carousel/23100411013453058133.jpg",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.446Z"
+  },
+  {
+    "url": "https://image-yx.ng-demo.xyz/image/defaultImg/carousel/23100111335045463404.jpg",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:43.446Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserBalance",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:47.488Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserBalance",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:52.488Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserBalance",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:49:57.487Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserBalance",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:50:02.486Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserBalance",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:50:07.486Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserBalance",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:50:12.487Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserBalance",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:50:17.486Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserBalance",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:50:22.485Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserBalance",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:50:27.486Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserBalance",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:50:32.486Z"
+  },
+  {
+    "url": "https://api-web-yx.ng-demo.xyz/web/user/getUserBalance",
+    "method": "POST",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 1610fb91cc0cece406ece847f516499b",
+      "referer": "https://pc-yx-black.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "1610fb91cc0cece406ece847f516499b"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:50:37.487Z"
+  }
+]

@@ -1,0 +1,1 @@
+document.write('<script src="./config/index.js?t=' + new Date().getTime() + '"><\/script>');

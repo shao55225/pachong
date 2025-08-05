@@ -1,0 +1,409 @@
+[
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/",
+    "method": "GET",
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:01.112Z"
+  },
+  {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "origin": "https://bw-admin-yx.ng-demo.xyz",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:02.160Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/cdn-cgi/speculation",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "origin": "https://bw-admin-yx.ng-demo.xyz",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:02.160Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/config/index.js?t=1754346062158",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:02.162Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/css/app.css",
+    "method": "GET",
+    "headers": {
+      "accept": "text/css,*/*;q=0.1",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:02.816Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/plugins/echarts-3.8.5/echarts.common.min.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:02.828Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/plugins/ueditor/ueditor.config.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:03.547Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/plugins/ueditor/ueditor.all.min.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:03.692Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/plugins/ueditor/lang/zh-cn/zh-cn.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:04.129Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/plugins/ueditor/jquery-2.2.3.min.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:04.260Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/js/manifest.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:04.470Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/js/vendor.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:04.594Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/js/app.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:05.497Z"
+  },
+  {
+    "url": "https://api-admin-yx.ng-demo.xyz/admin/sys/menu/nav?t=1754346065783",
+    "method": "GET",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "123ef9413d5eeb382f1730d0e80cbdc5"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:05.788Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/cdn-cgi/rum?",
+    "method": "POST",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "content-type": "application/json",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": "{\"memory\":{\"totalJSHeapSize\":16304502,\"usedJSHeapSize\":12693502,\"jsHeapSizeLimit\":2248146944},\"resources\":[],\"referrer\":\"\",\"eventType\":1,\"firstPaint\":2220,\"firstContentfulPaint\":0,\"startTime\":1754346061106.9,\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2024.6.1\",\"timings\":2},\"pageloadId\":\"b295ab37-d82d-4382-810e-b92b2165832d\",\"location\":\"https://bw-admin-yx.ng-demo.xyz/\",\"nt\":\"navigate\",\"timingsV2\":{\"unloadEventStart\":0,\"unloadEventEnd\":0,\"domInteractive\":1710.300000000745,\"domContentLoadedEventStart\":1720.300000000745,\"domContentLoadedEventEnd\":1720.300000000745,\"domComplete\":4683.60000000149,\"loadEventStart\":4683.70000000298,\"loadEventEnd\":4683.70000000298,\"type\":\"navigate\",\"redirectCount\":0,\"criticalCHRestart\":0,\"activationStart\":0,\"initiatorType\":\"navigation\",\"nextHopProtocol\":\"h2\",\"deliveryType\":\"\",\"workerStart\":0,\"redirectStart\":0,\"redirectEnd\":0,\"fetchStart\":2.300000000745058,\"domainLookupStart\":7.600000001490116,\"domainLookupEnd\":305.9000000022352,\"connectStart\":305.9000000022352,\"connectEnd\":518.8000000007451,\"secureConnectionStart\":404.5,\"requestStart\":519,\"responseStart\":1027.6000000014901,\"responseEnd\":1029.9000000022352,\"transferSize\":965,\"encodedBodySize\":665,\"decodedBodySize\":897,\"responseStatus\":200,\"firstInterimResponseStart\":0,\"renderBlockingStatus\":\"non-blocking\",\"finalResponseHeadersStart\":1027.6000000014901,\"name\":\"https://bw-admin-yx.ng-demo.xyz/#/home\",\"entryType\":\"navigation\",\"startTime\":0,\"duration\":4683.70000000298},\"dt\":\"\",\"siteToken\":\"2841ea2d8788407cbd7c0bcee2540c62\",\"st\":2}",
+    "timestamp": "2025-08-04T22:21:05.793Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/js/0.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:06.991Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/js/6.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:06.991Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/js/18.js",
+    "method": "GET",
+    "headers": {
+      "accept": "*/*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:06.992Z"
+  },
+  {
+    "url": "https://api-admin-yx.ng-demo.xyz/admin/sys/user/info?t=1754346067181",
+    "method": "GET",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "JSESSIONID=862D4A01CF572F1556FEA25D6AE515AF",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "123ef9413d5eeb382f1730d0e80cbdc5"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:07.236Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/img/recharge.7365580.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:07.640Z"
+  },
+  {
+    "url": "https://bw-admin-yx.ng-demo.xyz/2036091334/static/img/avatar.c58e465.png",
+    "method": "GET",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "token=123ef9413d5eeb382f1730d0e80cbdc5",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:07.640Z"
+  },
+  {
+    "url": "https://api-admin-yx.ng-demo.xyz/admin/order/manageAnalysis/getTop?t=1754346067594",
+    "method": "GET",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "JSESSIONID=862D4A01CF572F1556FEA25D6AE515AF",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "123ef9413d5eeb382f1730d0e80cbdc5"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:07.640Z"
+  },
+  {
+    "url": "https://api-admin-yx.ng-demo.xyz/admin/order/manageAnalysis/getLineChart?t=1754346067628",
+    "method": "GET",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "JSESSIONID=862D4A01CF572F1556FEA25D6AE515AF",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "123ef9413d5eeb382f1730d0e80cbdc5"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:07.640Z"
+  },
+  {
+    "url": "https://api-admin-yx.ng-demo.xyz/admin/order/manageAnalysis/getHistogram?t=1754346067630",
+    "method": "GET",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "JSESSIONID=862D4A01CF572F1556FEA25D6AE515AF",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "123ef9413d5eeb382f1730d0e80cbdc5"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:07.640Z"
+  },
+  {
+    "url": "https://api-admin-yx.ng-demo.xyz/admin/order/manageAnalysis/getPieChart?t=1754346067632",
+    "method": "GET",
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "authorization": "Bearer 123ef9413d5eeb382f1730d0e80cbdc5",
+      "cookie": "JSESSIONID=862D4A01CF572F1556FEA25D6AE515AF",
+      "referer": "https://bw-admin-yx.ng-demo.xyz/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"139\", \"Not;A=Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\"",
+      "token": "123ef9413d5eeb382f1730d0e80cbdc5"
+    },
+    "postData": null,
+    "timestamp": "2025-08-04T22:21:07.641Z"
+  }
+]

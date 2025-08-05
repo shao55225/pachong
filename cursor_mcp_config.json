@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@executeautomation/playwright-mcp-server"],
+      "env": {
+        "BROWSER": "chromium"
+      }
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"],
+      "env": {
+        "CONTEXT7_API_KEY": "your_api_key_here"
+      }
+    },
+    "interactive_feedback": {
+      "command": "/opt/homebrew/bin/python3.11",
+      "args": ["/Users/admin/dev/cursor-mcp/interactive-feedback-mcp/server.py"],
+      "env": {
+        "PYTHONPATH": "/Users/admin/dev/cursor-mcp/interactive-feedback-mcp"
+      }
+    }
+  }
+} 
